@@ -1,26 +1,27 @@
 # Training log: where the calls went right and wrong
 
-Rewritten by `scripts/training_log.js` after every run of the history workflow (last: 2026-12-03T01:14:05.185Z). Not served by the site. Every number here is recomputed from `log/*.jsonl`; README.md has the schema.
+Rewritten by `scripts/training_log.js` after every run of the history workflow (last: 2026-12-03T13:19:51.880Z). Not served by the site. Every number here is recomputed from `log/*.jsonl`; README.md has the schema.
 
-44 calls frozen, 42 judged, 48 runs logged.
+46 calls frozen, 44 judged, 49 runs logged.
 
 ## NIFTY
 
 | | |
 | --- | --- |
-| Judged sessions | 21 |
-| Right / wrong / no lean or flat | 12 / 7 / 2 |
-| "Always up" would have been right | 15 of 21 |
-| Close off the line, average | 269 points (1.08%) |
-| Net miss (market minus line) | +0.35%, the market closed above the line |
-| Close inside its likely range (68%) | 10 of 21 |
-| Close inside its wide range (95%) | 16 of 21 |
-| Open off the call, average | 191 points |
+| Judged sessions | 22 |
+| Right / wrong / no lean or flat | 12 / 7 / 3 |
+| "Always up" would have been right | 15 of 22 |
+| Close off the line, average | 257 points (1.03%) |
+| Net miss (market minus line) | +0.34%, the market closed above the line |
+| Close inside its likely range (68%) | 11 of 22 |
+| Close inside its wide range (95%) | 17 of 22 |
+| Open off the call, average | 189 points |
 
 The last 20 sessions, newest first (the call each session is judged on):
 
 | Session | Call | Odds up | Line said | Closed | Off by | Verdict | First reason |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-03 | no lean (advance) | 47% | 25,651 | 25,649 (-0.08%) | -3 | no-call |  |
 | 2026-12-02 | up (advance) | 68% | 25,991 | 25,670 (-0.86%) | -321 | wrong | Most of the miss was there at the open: it opened at 25,800.70, the call said 26,129.34 (-329 pts). |
 | 2026-12-01 | up (advance) | 85% | 26,310 | 25,893 (-0.98%) | -417 | wrong | Most of the miss was there at the open: it opened at 26,031.70, the call said 26,295.77 (-264 pts). |
 | 2026-11-30 | up (advance) | 71% | 25,723 | 26,151 (+2.12%) | +428 | right |  |
@@ -40,7 +41,6 @@ The last 20 sessions, newest first (the call each session is judged on):
 | 2026-11-06 | down (advance) | 5% | 24,257 | 25,030 (+2.01%) | +773 | wrong | After the call was frozen, the rupee (USD/INR) strengthened 0.61%, Nasdaq futures rose 1.1%. |
 | 2026-11-05 | no lean (advance) | 52% | 23,919 | 24,537 (+2.61%) | +618 | no-call | Most of the miss was there at the open: it opened at 24,378.05, the call said 23,979.43 (+399 pts). |
 | 2026-11-04 | up (advance) | 65% | 23,868 | 23,961 (+0.63%) | +92 | right |  |
-| 2026-11-03 | up (advance) | 81% | 23,632 | 23,811 (+1.58%) | +178 | right |  |
 
 By the situation the call was made in (two or more sessions):
 
@@ -66,19 +66,20 @@ By the situation the call was made in (two or more sessions):
 
 | | |
 | --- | --- |
-| Judged sessions | 21 |
-| Right / wrong / no lean or flat | 8 / 6 / 7 |
-| "Always up" would have been right | 15 of 21 |
-| Close off the line, average | 913 points (1.13%) |
-| Net miss (market minus line) | +0.35%, the market closed above the line |
-| Close inside its likely range (68%) | 13 of 21 |
-| Close inside its wide range (95%) | 19 of 21 |
-| Open off the call, average | 673 points |
+| Judged sessions | 22 |
+| Right / wrong / no lean or flat | 8 / 6 / 8 |
+| "Always up" would have been right | 15 of 22 |
+| Close off the line, average | 880 points (1.09%) |
+| Net miss (market minus line) | +0.32%, the market closed above the line |
+| Close inside its likely range (68%) | 14 of 22 |
+| Close inside its wide range (95%) | 20 of 22 |
+| Open off the call, average | 672 points |
 
 The last 20 sessions, newest first (the call each session is judged on):
 
 | Session | Call | Odds up | Line said | Closed | Off by | Verdict | First reason |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-03 | no lean (advance) | 49% | 83,554 | 83,367 (-0.32%) | -186 | no-call | After the call was frozen, the US VIX rose 17.6%, S&P 500 futures fell 0.7%. |
 | 2026-12-02 | up (advance) | 79% | 85,119 | 83,631 (-1.01%) | -1488 | wrong | Most of the miss was there at the open: it opened at 84,104.94, the call said 85,253.39 (-1,148 pts). |
 | 2026-12-01 | up (advance) | 81% | 85,691 | 84,483 (-0.63%) | -1208 | wrong | Most of the miss was there at the open: it opened at 84,892.41, the call said 85,493.15 (-601 pts). |
 | 2026-11-30 | up (advance) | 72% | 83,720 | 85,021 (+2.02%) | +1301 | right |  |
@@ -98,7 +99,6 @@ The last 20 sessions, newest first (the call each session is judged on):
 | 2026-11-06 | down (advance) | 23% | 78,339 | 81,028 (+2.17%) | +2689 | wrong | After the call was frozen, the rupee (USD/INR) strengthened 0.60%. |
 | 2026-11-05 | up (advance) | 82% | 78,040 | 79,310 (+2.60%) | +1270 | right |  |
 | 2026-11-04 | up (advance) | 80% | 77,410 | 77,301 (+0.50%) | -109 | right |  |
-| 2026-11-03 | up (advance) | 55% | 75,794 | 76,918 (+1.62%) | +1124 | right |  |
 
 By the situation the call was made in (two or more sessions):
 
@@ -130,15 +130,15 @@ By the situation the call was made in (two or more sessions):
 
 | Input | Right way | Wrong way | Rate |
 | --- | --- | --- | --- |
+| momentum | 28 | 14 | 67% |
 | global | 24 | 17 | 59% |
-| momentum | 28 | 12 | 70% |
-| seasonal | 25 | 12 | 68% |
-| levels | 21 | 15 | 58% |
-| options | 12 | 16 | 43% |
-| flow | 14 | 14 | 50% |
-| kronos | 8 | 9 | 47% |
-| structure | 4 | 11 | 27% |
-| news | 4 | 8 | 33% |
+| seasonal | 25 | 14 | 64% |
+| levels | 21 | 17 | 55% |
+| options | 14 | 16 | 47% |
+| flow | 16 | 14 | 53% |
+| kronos | 8 | 10 | 44% |
+| structure | 5 | 11 | 31% |
+| news | 5 | 8 | 38% |
 | crowd | 3 | 7 | 30% |
 
 ## The five biggest gaps between line and close
@@ -151,8 +151,8 @@ By the situation the call was made in (two or more sessions):
 
 ## What the record had learned at the last run
 
-- judged sessions behind the fit: 21
-- opening gap gain: 0.862 from 21 opens
-- session move size: 0.4, lean 0.00% from 21 sessions (raw slope -0.013, lean t 1.5)
+- judged sessions behind the fit: 22
+- opening gap gain: 0.876 from 22 opens
+- session move size: 0.4, lean 0.00% from 22 sessions (raw slope -0.038, lean t 1.35)
 - lane weights: news 0.1672, momentum 0.1479, global 0.1113, structure 0.0904, seasonal 0.0836, levels 0.0557, flow 0.0488, options 0.0773, model 0.0673, kronos 0.0537, history 0.0571, crowd 0.0397
 
