@@ -1,8 +1,8 @@
 # Training log: where the calls went right and wrong
 
-Rewritten by `scripts/training_log.js` after every run of the history workflow (last: 2026-12-09T15:39:34.306Z). Not served by the site. Every number here is recomputed from `log/*.jsonl`; README.md has the schema.
+Rewritten by `scripts/training_log.js` after every run of the history workflow (last: 2026-12-10T01:30:07.864Z). Not served by the site. Every number here is recomputed from `log/*.jsonl`; README.md has the schema.
 
-56 calls frozen, 54 judged, 56 runs logged.
+56 calls frozen, 54 judged, 57 runs logged.
 
 ## NIFTY
 
@@ -156,4 +156,5 @@ By the situation the call was made in (two or more sessions):
 - opening gap gain: 0.824 from 27 opens
 - session move size: 0.4, lean 0.00% from 26 sessions (raw slope 0.091, lean t 1.52)
 - lane weights: news 0.1658, momentum 0.1543, global 0.1103, structure 0.0896, seasonal 0.0842, levels 0.0552, flow 0.0483, options 0.0766, model 0.0666, kronos 0.0532, history 0.0566, crowd 0.0393
+- notes from that run: NIFTY: 2026-12-10 already has its advance call | SENSEX: 2026-12-10 already has its advance call
 
