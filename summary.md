@@ -1,26 +1,27 @@
 # Training log: where the calls went right and wrong
 
-Rewritten by `scripts/training_log.js` after every run of the history workflow (last: 2026-12-11T04:23:30.669Z). Not served by the site. Every number here is recomputed from `log/*.jsonl`; README.md has the schema.
+Rewritten by `scripts/training_log.js` after every run of the history workflow (last: 2026-12-11T18:49:40.121Z). Not served by the site. Every number here is recomputed from `log/*.jsonl`; README.md has the schema.
 
-58 calls frozen, 56 judged, 59 runs logged.
+60 calls frozen, 58 judged, 60 runs logged.
 
 ## NIFTY
 
 | | |
 | --- | --- |
-| Judged sessions | 27 |
-| Right / wrong / no lean or flat | 13 / 11 / 3 |
-| "Always up" would have been right | 19 of 27 |
-| Close off the line, average | 239 points (0.95%) |
-| Net miss (market minus line) | +0.29%, the market closed above the line |
-| Close inside its likely range (68%) | 14 of 27 |
-| Close inside its wide range (95%) | 21 of 27 |
-| Open off the call, average | 173 points |
+| Judged sessions | 28 |
+| Right / wrong / no lean or flat | 13 / 12 / 3 |
+| "Always up" would have been right | 20 of 28 |
+| Close off the line, average | 242 points (0.96%) |
+| Net miss (market minus line) | +0.32%, the market closed above the line |
+| Close inside its likely range (68%) | 14 of 28 |
+| Close inside its wide range (95%) | 22 of 28 |
+| Open off the call, average | 170 points |
 
 The last 20 sessions, newest first (the call each session is judged on):
 
 | Session | Call | Odds up | Line said | Closed | Off by | Verdict | First reason |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-11 | down (advance) | 32% | 25,612 | 25,922 (+0.79%) | +310 | wrong | Pointed the wrong way: global cue, options positioning, momentum. The right way: seasonal, price models. |
 | 2026-12-10 | up (advance) | 77% | 26,042 | 25,719 (-0.94%) | -322 | wrong | After the call was frozen, S&P 500 futures fell 2.0%, Dow futures fell 2.3%, Nasdaq futures fell 1.9%. |
 | 2026-12-09 | up (advance) | 62% | 25,998 | 25,963 (+0.11%) | -35 | right |  |
 | 2026-12-08 | down (advance) | 38% | 25,874 | 25,935 (+0.06%) | +61 | wrong | 16 strong headlines after the call pointed up. The loudest, at 14:12: "Adani Ports shares: Jefferies sees 18%  |
@@ -40,24 +41,23 @@ The last 20 sessions, newest first (the call each session is judged on):
 | 2026-11-17 | no lean (advance) | 47% | 25,257 | 25,387 (+0.38%) | +130 | no-call | Most of the miss was there at the open: it opened at 25,323.65, the call said 25,178.66 (+145 pts). |
 | 2026-11-16 | down (advance) | 38% | 25,080 | 25,291 (+0.58%) | +211 | wrong | 44 strong headlines after the call pointed up. The loudest, at 11:12: "Saw the rally coming? How India's mutua |
 | 2026-11-13 | down (advance) | 36% | 25,246 | 25,144 (-0.61%) | -102 | right |  |
-| 2026-11-12 | up (advance) | 82% | 25,494 | 25,299 (+0.17%) | -194 | right |  |
 
 By the situation the call was made in (two or more sessions):
 
 | Situation | Sessions | Right |
 | --- | --- | --- |
-| mixed news | 21 | 11 (52%) |
-| FII buying | 19 | 11 (58%) |
-| VIX normal | 18 | 8 (44%) |
+| mixed news | 22 | 11 (50%) |
+| FII buying | 20 | 11 (55%) |
+| VIX normal | 19 | 8 (42%) |
 | RSI overbought | 15 | 8 (53%) |
 | an uptrend | 15 | 9 (60%) |
 | a gap-up open | 11 | 8 (73%) |
-| a gap-down open | 7 | 2 (29%) |
+| a gap-down open | 8 | 2 (25%) |
+| a downtrend | 7 | 3 (43%) |
 | a flat open | 6 | 3 (50%) |
-| a downtrend | 6 | 3 (50%) |
 | VIX elevated | 6 | 5 (83%) |
+| RSI mid-range | 5 | 3 (60%) |
 | RSI oversold | 5 | 2 (40%) |
-| RSI mid-range | 4 | 3 (75%) |
 | FII flat | 4 | 1 (25%) |
 | a range-bound tape | 3 | 1 (33%) |
 | positive news | 3 | 2 (67%) |
@@ -66,19 +66,20 @@ By the situation the call was made in (two or more sessions):
 
 | | |
 | --- | --- |
-| Judged sessions | 27 |
-| Right / wrong / no lean or flat | 8 / 9 / 10 |
-| "Always up" would have been right | 18 of 27 |
-| Close off the line, average | 810 points (1.00%) |
-| Net miss (market minus line) | +0.29%, the market closed above the line |
-| Close inside its likely range (68%) | 18 of 27 |
-| Close inside its wide range (95%) | 25 of 27 |
-| Open off the call, average | 612 points |
+| Judged sessions | 28 |
+| Right / wrong / no lean or flat | 8 / 9 / 11 |
+| "Always up" would have been right | 19 of 28 |
+| Close off the line, average | 815 points (1.00%) |
+| Net miss (market minus line) | +0.32%, the market closed above the line |
+| Close inside its likely range (68%) | 19 of 28 |
+| Close inside its wide range (95%) | 26 of 28 |
+| Open off the call, average | 592 points |
 
 The last 20 sessions, newest first (the call each session is judged on):
 
 | Session | Call | Odds up | Line said | Closed | Off by | Verdict | First reason |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-11 | no lean (advance) | 47% | 83,673 | 84,624 (+0.78%) | +951 | no-call | The lines parted at 11:42 and did not meet again. |
 | 2026-12-10 | up (advance) | 59% | 84,674 | 83,968 (-0.62%) | -706 | wrong | After the call was frozen, S&P 500 futures fell 2.0%, Dow futures fell 2.3%, Nasdaq futures fell 1.9%. |
 | 2026-12-09 | up (advance) | 61% | 84,753 | 84,493 (-0.06%) | -260 | wrong | 3 strong headlines after the call pointed down. The loudest, at 15:22: "U.S. Treasury Yields Fall Ahead of Exp |
 | 2026-12-08 | no lean (advance) | 50% | 84,461 | 84,539 (+0.07%) | +78 | no-call | Most of the miss was there at the open: it opened at 84,438.34, the call said 84,310.11 (+128 pts). |
@@ -98,7 +99,6 @@ The last 20 sessions, newest first (the call each session is judged on):
 | 2026-11-17 | down (advance) | 41% | 81,923 | 82,532 (+0.52%) | +609 | wrong | 40 strong headlines after the call pointed up. The loudest, at 13:29: "Bank Nifty scales record high as broad  |
 | 2026-11-16 | no lean (advance) | 47% | 81,135 | 82,105 (+0.63%) | +970 | no-call | Most of the miss was there at the open: it opened at 81,857.39, the call said 80,890.11 (+967 pts). |
 | 2026-11-13 | no lean (advance) | 50% | 81,787 | 81,592 (-0.39%) | -194 | no-call |  |
-| 2026-11-12 | up (advance) | 55% | 82,611 | 81,911 (+0.04%) | -700 | right |  |
 
 By the situation the call was made in (two or more sessions):
 
@@ -119,28 +119,28 @@ By the situation the call was made in (two or more sessions):
 
 ## Why the wrong calls missed
 
-- its own inputs pointed the wrong way: 20
+- its own inputs pointed the wrong way: 21
 - most of the miss was already there at the open: 18
+- a bigger move than its own range: 14
 - the overnight cues moved after the freeze: 13
-- a bigger move than its own range: 13
 - strong news after the freeze: 11
 - an event on the calendar: 8
-- the session turned against the line: 3
+- the session turned against the line: 4
 - FII flows that day: 2
 
 ## Inputs: pointed the way the session went
 
 | Input | Right way | Wrong way | Rate |
 | --- | --- | --- | --- |
-| momentum | 34 | 18 | 65% |
-| global | 25 | 25 | 50% |
-| seasonal | 32 | 17 | 65% |
-| levels | 23 | 21 | 52% |
-| options | 17 | 19 | 47% |
+| momentum | 34 | 20 | 63% |
+| global | 25 | 27 | 48% |
+| seasonal | 34 | 17 | 67% |
+| levels | 24 | 21 | 53% |
+| options | 17 | 21 | 45% |
 | flow | 16 | 18 | 47% |
-| kronos | 11 | 12 | 48% |
-| structure | 6 | 14 | 30% |
-| news | 7 | 12 | 37% |
+| kronos | 12 | 12 | 50% |
+| structure | 8 | 14 | 36% |
+| news | 7 | 14 | 33% |
 | crowd | 3 | 8 | 27% |
 
 ## The five biggest gaps between line and close
@@ -153,9 +153,8 @@ By the situation the call was made in (two or more sessions):
 
 ## What the record had learned at the last run
 
-- judged sessions behind the fit: 27
-- opening gap gain: 0.825 from 28 opens
-- session move size: 0.4, lean 0.00% from 27 sessions (raw slope 0.065, lean t 1.33)
+- judged sessions behind the fit: 28
+- opening gap gain: 0.819 from 29 opens
+- session move size: 0.466, lean 0.00% from 28 sessions (raw slope 0.275, lean t 1.49)
 - lane weights: news 0.1658, momentum 0.1543, global 0.1103, structure 0.0896, seasonal 0.0842, levels 0.0552, flow 0.0483, options 0.0766, model 0.0666, kronos 0.0532, history 0.0566, crowd 0.0393
-- notes from that run: NIFTY: 2026-12-11 already has its advance call | SENSEX: 2026-12-11 already has its advance call
 
