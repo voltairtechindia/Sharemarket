@@ -1,26 +1,27 @@
 # Training log: where the calls went right and wrong
 
-Rewritten by `scripts/training_log.js` after every run of the history workflow (last: 2026-12-24T09:33:49.607Z). Not served by the site. Every number here is recomputed from `log/*.jsonl`; README.md has the schema.
+Rewritten by `scripts/training_log.js` after every run of the history workflow (last: 2026-12-24T17:43:28.612Z). Not served by the site. Every number here is recomputed from `log/*.jsonl`; README.md has the schema.
 
-76 calls frozen, 74 judged, 78 runs logged.
+78 calls frozen, 76 judged, 79 runs logged.
 
 ## NIFTY
 
 | | |
 | --- | --- |
-| Judged sessions | 36 |
-| Right / wrong / no lean or flat | 15 / 18 / 3 |
-| "Always up" would have been right | 23 of 36 |
-| Close off the line, average | 218 points (0.87%) |
-| Net miss (market minus line) | +0.16%, the market closed above the line |
-| Close inside its likely range (68%) | 19 of 36 |
-| Close inside its wide range (95%) | 28 of 36 |
-| Open off the call, average | 165 points |
+| Judged sessions | 37 |
+| Right / wrong / no lean or flat | 15 / 19 / 3 |
+| "Always up" would have been right | 23 of 37 |
+| Close off the line, average | 219 points (0.87%) |
+| Net miss (market minus line) | +0.12%, the market closed above the line |
+| Close inside its likely range (68%) | 19 of 37 |
+| Close inside its wide range (95%) | 28 of 37 |
+| Open off the call, average | 162 points |
 
 The last 20 sessions, newest first (the call each session is judged on):
 
 | Session | Call | Odds up | Line said | Closed | Off by | Verdict | First reason |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 | up (advance) | 55% | 25,543 | 25,280 (-0.96%) | -262 | wrong | A bigger move than the call allowed for: it closed outside even the wide range (25,309.35 to 25,776.08). |
 | 2026-12-23 | down (advance) | 38% | 25,410 | 25,526 (+0.24%) | +116 | wrong | After the call was frozen, Nasdaq futures rose 1.2%, Brent crude fell 2.8%, Hang Seng rose 1.6%. |
 | 2026-12-22 | up (advance) | 69% | 25,665 | 25,465 (-0.38%) | -199 | wrong | Most of the miss was there at the open: it opened at 25,570.90, the call said 25,807.90 (-237 pts). |
 | 2026-12-21 | up (advance) | 86% | 25,838 | 25,563 (-0.65%) | -275 | wrong | Most of the miss was there at the open: it opened at 25,730.15, the call said 26,012.34 (-282 pts). |
@@ -40,26 +41,25 @@ The last 20 sessions, newest first (the call each session is judged on):
 | 2026-12-01 | up (advance) | 85% | 26,310 | 25,893 (-0.98%) | -417 | wrong | Most of the miss was there at the open: it opened at 26,031.70, the call said 26,295.77 (-264 pts). |
 | 2026-11-30 | up (advance) | 71% | 25,723 | 26,151 (+2.12%) | +428 | right |  |
 | 2026-11-27 | up (advance) | 72% | 26,003 | 25,607 (-1.07%) | -396 | wrong | 24 strong headlines after the call pointed down. The loudest, at 12:34: "Why is Indian stock market falling to |
-| 2026-11-26 | down (advance) | 36% | 25,719 | 25,885 (+0.25%) | +165 | wrong | Most of the miss was there at the open: it opened at 25,873.20, the call said 25,609.56 (+264 pts). |
 
 By the situation the call was made in (two or more sessions):
 
 | Situation | Sessions | Right |
 | --- | --- | --- |
-| mixed news | 30 | 13 (43%) |
-| VIX normal | 27 | 10 (37%) |
+| mixed news | 31 | 13 (42%) |
+| VIX normal | 28 | 10 (36%) |
 | FII buying | 25 | 12 (48%) |
-| RSI overbought | 18 | 8 (44%) |
+| RSI overbought | 19 | 8 (42%) |
+| an uptrend | 18 | 9 (50%) |
 | a gap-up open | 17 | 10 (59%) |
-| an uptrend | 17 | 9 (53%) |
 | a gap-down open | 9 | 2 (22%) |
 | a downtrend | 9 | 4 (44%) |
 | RSI mid-range | 9 | 5 (56%) |
+| a flat open | 8 | 3 (38%) |
 | a range-bound tape | 7 | 2 (29%) |
-| a flat open | 7 | 3 (43%) |
+| FII flat | 6 | 2 (33%) |
 | RSI oversold | 6 | 2 (33%) |
 | VIX elevated | 6 | 5 (83%) |
-| FII flat | 5 | 2 (40%) |
 | FII selling | 3 | 1 (33%) |
 | positive news | 3 | 2 (67%) |
 
@@ -67,19 +67,20 @@ By the situation the call was made in (two or more sessions):
 
 | | |
 | --- | --- |
-| Judged sessions | 36 |
-| Right / wrong / no lean or flat | 9 / 11 / 16 |
-| "Always up" would have been right | 22 of 35 |
-| Close off the line, average | 763 points (0.93%) |
-| Net miss (market minus line) | +0.12%, the market closed above the line |
-| Close inside its likely range (68%) | 26 of 36 |
-| Close inside its wide range (95%) | 34 of 36 |
-| Open off the call, average | 581 points |
+| Judged sessions | 37 |
+| Right / wrong / no lean or flat | 9 / 11 / 17 |
+| "Always up" would have been right | 22 of 36 |
+| Close off the line, average | 762 points (0.93%) |
+| Net miss (market minus line) | +0.10%, the market closed above the line |
+| Close inside its likely range (68%) | 27 of 37 |
+| Close inside its wide range (95%) | 35 of 37 |
+| Open off the call, average | 569 points |
 
 The last 20 sessions, newest first (the call each session is judged on):
 
 | Session | Call | Odds up | Line said | Closed | Off by | Verdict | First reason |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 | no lean (advance) | 50% | 82,872 | 82,141 (-0.81%) | -731 | no-call | FII sold ₹1,855 crore in cash that day. |
 | 2026-12-23 | no lean (advance) | 47% | 82,660 | 82,815 (+0.07%) | +155 | no-call | Most of the miss was there at the open: it opened at 82,779.00, the call said 82,451.95 (+327 pts). |
 | 2026-12-22 | no lean (advance) | 54% | 83,483 | 82,756 (-0.49%) | -727 | no-call | Most of the miss was there at the open: it opened at 83,232.72, the call said 83,963.85 (-731 pts). |
 | 2026-12-21 | up (advance) | 69% | 84,445 | 83,166 (-0.89%) | -1279 | wrong | Most of the miss was there at the open: it opened at 83,613.89, the call said 84,837.70 (-1,224 pts). |
@@ -99,7 +100,6 @@ The last 20 sessions, newest first (the call each session is judged on):
 | 2026-12-01 | up (advance) | 81% | 85,691 | 84,483 (-0.63%) | -1208 | wrong | Most of the miss was there at the open: it opened at 84,892.41, the call said 85,493.15 (-601 pts). |
 | 2026-11-30 | up (advance) | 72% | 83,720 | 85,021 (+2.02%) | +1301 | right |  |
 | 2026-11-27 | no lean (advance) | 53% | 84,693 | 83,339 (-1.17%) | -1354 | no-call | 24 strong headlines after the call pointed down. The loudest, at 12:34: "Why is Indian stock market falling to |
-| 2026-11-26 | down (advance) | 38% | 83,569 | 84,329 (+0.47%) | +759 | wrong | Most of the miss was there at the open: it opened at 84,283.97, the call said 83,256.59 (+1,027 pts). |
 
 By the situation the call was made in (two or more sessions):
 
@@ -121,28 +121,28 @@ By the situation the call was made in (two or more sessions):
 
 ## Why the wrong calls missed
 
-- its own inputs pointed the wrong way: 29
+- its own inputs pointed the wrong way: 30
 - most of the miss was already there at the open: 24
-- a bigger move than its own range: 18
+- a bigger move than its own range: 19
 - the overnight cues moved after the freeze: 17
 - strong news after the freeze: 13
 - an event on the calendar: 10
+- FII flows that day: 6
 - the session turned against the line: 6
-- FII flows that day: 5
 
 ## Inputs: pointed the way the session went
 
 | Input | Right way | Wrong way | Rate |
 | --- | --- | --- | --- |
-| momentum | 41 | 27 | 60% |
-| seasonal | 40 | 26 | 61% |
-| global | 29 | 37 | 44% |
-| levels | 28 | 26 | 52% |
+| momentum | 42 | 28 | 60% |
+| seasonal | 40 | 28 | 59% |
+| global | 29 | 39 | 43% |
+| levels | 30 | 26 | 54% |
 | options | 23 | 25 | 48% |
-| flow | 22 | 22 | 50% |
-| kronos | 16 | 16 | 50% |
+| flow | 22 | 23 | 49% |
+| kronos | 16 | 17 | 48% |
 | news | 15 | 17 | 47% |
-| structure | 9 | 19 | 32% |
+| structure | 10 | 19 | 34% |
 | crowd | 3 | 8 | 27% |
 
 ## The five biggest gaps between line and close
@@ -155,9 +155,8 @@ By the situation the call was made in (two or more sessions):
 
 ## What the record had learned at the last run
 
-- judged sessions behind the fit: 36
-- opening gap gain: 0.734 from 37 opens
-- session move size: 0.413, lean 0.00% from 36 sessions (raw slope 0.249, lean t 1.62)
+- judged sessions behind the fit: 37
+- opening gap gain: 0.736 from 38 opens
+- session move size: 0.408, lean 0.00% from 37 sessions (raw slope 0.247, lean t 1.42)
 - lane weights: news 0.1653, momentum 0.1539, global 0.11, structure 0.0894, seasonal 0.0865, levels 0.0551, flow 0.0482, options 0.0764, model 0.0664, kronos 0.0531, history 0.0565, crowd 0.0392
-- notes from that run: NIFTY: 2026-12-24 already has its advance call | SENSEX: 2026-12-24 already has its advance call
 
