@@ -1,8 +1,8 @@
 # Training log: where the calls went right and wrong
 
-Rewritten by `scripts/training_log.js` after every run of the history workflow (last: 2026-12-25T09:39:47.005Z). Not served by the site. Every number here is recomputed from `log/*.jsonl`; README.md has the schema.
+Rewritten by `scripts/training_log.js` after every run of the history workflow (last: 2026-12-25T17:42:40.069Z). Not served by the site. Every number here is recomputed from `log/*.jsonl`; README.md has the schema.
 
-78 calls frozen, 76 judged, 80 runs logged.
+78 calls frozen, 76 judged, 81 runs logged.
 
 ## NIFTY
 
