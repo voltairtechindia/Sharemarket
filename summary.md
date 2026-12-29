@@ -1,26 +1,27 @@
 # Training log: where the calls went right and wrong
 
-Rewritten by `scripts/training_log.js` after every run of the history workflow (last: 2026-12-28T21:31:11.024Z). Not served by the site. Every number here is recomputed from `log/*.jsonl`; README.md has the schema.
+Rewritten by `scripts/training_log.js` after every run of the history workflow (last: 2026-12-29T10:10:10.443Z). Not served by the site. Every number here is recomputed from `log/*.jsonl`; README.md has the schema.
 
-80 calls frozen, 78 judged, 83 runs logged.
+81 calls frozen, 79 judged, 84 runs logged.
 
 ## NIFTY
 
 | | |
 | --- | --- |
-| Judged sessions | 38 |
-| Right / wrong / no lean or flat | 16 / 19 / 3 |
-| "Always up" would have been right | 24 of 38 |
-| Close off the line, average | 215 points (0.85%) |
-| Net miss (market minus line) | +0.12%, the market closed above the line |
-| Close inside its likely range (68%) | 20 of 38 |
-| Close inside its wide range (95%) | 29 of 38 |
-| Open off the call, average | 160 points |
+| Judged sessions | 39 |
+| Right / wrong / no lean or flat | 17 / 19 / 3 |
+| "Always up" would have been right | 24 of 39 |
+| Close off the line, average | 212 points (0.84%) |
+| Net miss (market minus line) | +0.11%, the market closed above the line |
+| Close inside its likely range (68%) | 20 of 39 |
+| Close inside its wide range (95%) | 30 of 39 |
+| Open off the call, average | 159 points |
 
 The last 20 sessions, newest first (the call each session is judged on):
 
 | Session | Call | Odds up | Line said | Closed | Off by | Verdict | First reason |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-29 | down (advance) | 32% | 25,331 | 25,223 (-0.66%) | -107 | right |  |
 | 2026-12-28 | up (advance) | 65% | 25,345 | 25,391 (+0.44%) | +46 | right |  |
 | 2026-12-24 | up (advance) | 55% | 25,543 | 25,280 (-0.96%) | -262 | wrong | A bigger move than the call allowed for: it closed outside even the wide range (25,309.35 to 25,776.08). |
 | 2026-12-23 | down (advance) | 38% | 25,410 | 25,526 (+0.24%) | +116 | wrong | After the call was frozen, Nasdaq futures rose 1.2%, Brent crude fell 2.8%, Hang Seng rose 1.6%. |
@@ -40,27 +41,26 @@ The last 20 sessions, newest first (the call each session is judged on):
 | 2026-12-03 | no lean (advance) | 47% | 25,651 | 25,649 (-0.08%) | -3 | no-call |  |
 | 2026-12-02 | up (advance) | 68% | 25,991 | 25,670 (-0.86%) | -321 | wrong | Most of the miss was there at the open: it opened at 25,800.70, the call said 26,129.34 (-329 pts). |
 | 2026-12-01 | up (advance) | 85% | 26,310 | 25,893 (-0.98%) | -417 | wrong | Most of the miss was there at the open: it opened at 26,031.70, the call said 26,295.77 (-264 pts). |
-| 2026-11-30 | up (advance) | 71% | 25,723 | 26,151 (+2.12%) | +428 | right |  |
 
 By the situation the call was made in (two or more sessions):
 
 | Situation | Sessions | Right |
 | --- | --- | --- |
-| mixed news | 32 | 14 (44%) |
-| VIX normal | 29 | 11 (38%) |
+| mixed news | 33 | 15 (45%) |
+| VIX normal | 30 | 12 (40%) |
 | FII buying | 25 | 12 (48%) |
-| RSI overbought | 19 | 8 (42%) |
+| RSI overbought | 20 | 9 (45%) |
 | a gap-up open | 18 | 11 (61%) |
 | an uptrend | 18 | 9 (50%) |
+| a gap-down open | 10 | 3 (30%) |
 | RSI mid-range | 10 | 6 (60%) |
-| a gap-down open | 9 | 2 (22%) |
+| a range-bound tape | 9 | 4 (44%) |
 | a downtrend | 9 | 4 (44%) |
-| a range-bound tape | 8 | 3 (38%) |
 | a flat open | 8 | 3 (38%) |
 | FII flat | 6 | 2 (33%) |
 | RSI oversold | 6 | 2 (33%) |
 | VIX elevated | 6 | 5 (83%) |
-| FII selling | 4 | 2 (50%) |
+| FII selling | 5 | 3 (60%) |
 | positive news | 3 | 2 (67%) |
 
 ## SENSEX
@@ -134,15 +134,15 @@ By the situation the call was made in (two or more sessions):
 
 | Input | Right way | Wrong way | Rate |
 | --- | --- | --- | --- |
-| momentum | 42 | 29 | 59% |
-| global | 31 | 39 | 44% |
-| seasonal | 42 | 28 | 60% |
-| levels | 31 | 27 | 53% |
-| options | 23 | 27 | 46% |
+| momentum | 42 | 30 | 58% |
+| global | 32 | 39 | 45% |
+| seasonal | 42 | 29 | 59% |
+| levels | 32 | 27 | 54% |
+| options | 23 | 28 | 45% |
 | flow | 22 | 25 | 47% |
-| kronos | 17 | 17 | 50% |
+| kronos | 17 | 18 | 49% |
 | news | 15 | 17 | 47% |
-| structure | 10 | 19 | 34% |
+| structure | 11 | 19 | 37% |
 | crowd | 3 | 8 | 27% |
 
 ## The five biggest gaps between line and close
@@ -155,9 +155,9 @@ By the situation the call was made in (two or more sessions):
 
 ## What the record had learned at the last run
 
-- judged sessions behind the fit: 38
-- opening gap gain: 0.726 from 39 opens
-- session move size: 0.4, lean 0.00% from 38 sessions (raw slope 0.24, lean t 1.51)
+- judged sessions behind the fit: 39
+- opening gap gain: 0.716 from 40 opens
+- session move size: 0.4, lean 0.00% from 39 sessions (raw slope 0.213, lean t 1.31)
 - lane weights: news 0.1653, momentum 0.1539, global 0.11, structure 0.0894, seasonal 0.0865, levels 0.0551, flow 0.0482, options 0.0764, model 0.0664, kronos 0.0531, history 0.0565, crowd 0.0392
-- notes from that run: NIFTY: 2026-12-29 already has its advance call | SENSEX: 2026-12-29 already has its advance call
+- notes from that run: SENSEX: nothing frozen, the bars for 2026-12-29 stop at 15:20, before the close
 
