@@ -1,8 +1,8 @@
 # Training log: where the calls went right and wrong
 
-Rewritten by `scripts/training_log.js` after every run of the history workflow (last: 2026-12-29T10:10:10.443Z). Not served by the site. Every number here is recomputed from `log/*.jsonl`; README.md has the schema.
+Rewritten by `scripts/training_log.js` after every run of the history workflow (last: 2026-12-29T18:49:31.447Z). Not served by the site. Every number here is recomputed from `log/*.jsonl`; README.md has the schema.
 
-81 calls frozen, 79 judged, 84 runs logged.
+82 calls frozen, 80 judged, 85 runs logged.
 
 ## NIFTY
 
@@ -67,19 +67,20 @@ By the situation the call was made in (two or more sessions):
 
 | | |
 | --- | --- |
-| Judged sessions | 38 |
-| Right / wrong / no lean or flat | 9 / 11 / 18 |
-| "Always up" would have been right | 23 of 37 |
-| Close off the line, average | 748 points (0.91%) |
-| Net miss (market minus line) | +0.10%, the market closed above the line |
-| Close inside its likely range (68%) | 28 of 38 |
-| Close inside its wide range (95%) | 36 of 38 |
-| Open off the call, average | 560 points |
+| Judged sessions | 39 |
+| Right / wrong / no lean or flat | 9 / 11 / 19 |
+| "Always up" would have been right | 23 of 38 |
+| Close off the line, average | 742 points (0.91%) |
+| Net miss (market minus line) | +0.08%, the market closed above the line |
+| Close inside its likely range (68%) | 29 of 39 |
+| Close inside its wide range (95%) | 37 of 39 |
+| Open off the call, average | 555 points |
 
 The last 20 sessions, newest first (the call each session is judged on):
 
 | Session | Call | Odds up | Line said | Closed | Off by | Verdict | First reason |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-29 | no lean (advance) | 48% | 82,431 | 81,906 (-0.74%) | -525 | no-call | The lines parted at 11:02 and did not meet again. |
 | 2026-12-28 | no lean (advance) | 51% | 82,299 | 82,519 (+0.46%) | +220 | no-call | 29 strong headlines after the call pointed up. The loudest, at 14:42: "Small-cap stock under ₹50 with 1:10 sto |
 | 2026-12-24 | no lean (advance) | 50% | 82,872 | 82,141 (-0.81%) | -731 | no-call | FII sold ₹1,855 crore in cash that day. |
 | 2026-12-23 | no lean (advance) | 47% | 82,660 | 82,815 (+0.07%) | +155 | no-call | Most of the miss was there at the open: it opened at 82,779.00, the call said 82,451.95 (+327 pts). |
@@ -99,7 +100,6 @@ The last 20 sessions, newest first (the call each session is judged on):
 | 2026-12-03 | no lean (advance) | 49% | 83,554 | 83,367 (-0.32%) | -186 | no-call | After the call was frozen, the US VIX rose 17.6%, S&P 500 futures fell 0.7%. |
 | 2026-12-02 | up (advance) | 79% | 85,119 | 83,631 (-1.01%) | -1488 | wrong | Most of the miss was there at the open: it opened at 84,104.94, the call said 85,253.39 (-1,148 pts). |
 | 2026-12-01 | up (advance) | 81% | 85,691 | 84,483 (-0.63%) | -1208 | wrong | Most of the miss was there at the open: it opened at 84,892.41, the call said 85,493.15 (-601 pts). |
-| 2026-11-30 | up (advance) | 72% | 83,720 | 85,021 (+2.02%) | +1301 | right |  |
 
 By the situation the call was made in (two or more sessions):
 
@@ -134,11 +134,11 @@ By the situation the call was made in (two or more sessions):
 
 | Input | Right way | Wrong way | Rate |
 | --- | --- | --- | --- |
-| momentum | 42 | 30 | 58% |
-| global | 32 | 39 | 45% |
-| seasonal | 42 | 29 | 59% |
+| momentum | 42 | 31 | 58% |
+| global | 33 | 39 | 46% |
+| seasonal | 42 | 30 | 58% |
 | levels | 32 | 27 | 54% |
-| options | 23 | 28 | 45% |
+| options | 23 | 29 | 44% |
 | flow | 22 | 25 | 47% |
 | kronos | 17 | 18 | 49% |
 | news | 15 | 17 | 47% |
@@ -159,5 +159,5 @@ By the situation the call was made in (two or more sessions):
 - opening gap gain: 0.716 from 40 opens
 - session move size: 0.4, lean 0.00% from 39 sessions (raw slope 0.213, lean t 1.31)
 - lane weights: news 0.1653, momentum 0.1539, global 0.11, structure 0.0894, seasonal 0.0865, levels 0.0551, flow 0.0482, options 0.0764, model 0.0664, kronos 0.0531, history 0.0565, crowd 0.0392
-- notes from that run: SENSEX: nothing frozen, the bars for 2026-12-29 stop at 15:20, before the close
+- notes from that run: NIFTY: 2026-12-30 already has its advance call
 
