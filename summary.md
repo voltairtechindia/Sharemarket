@@ -1,26 +1,27 @@
 # Training log: where the calls went right and wrong
 
-Rewritten by `scripts/training_log.js` after every run of the history workflow (last: 2026-12-31T09:59:45.949Z). Not served by the site. Every number here is recomputed from `log/*.jsonl`; README.md has the schema.
+Rewritten by `scripts/training_log.js` after every run of the history workflow (last: 2026-12-31T18:41:56.298Z). Not served by the site. Every number here is recomputed from `log/*.jsonl`; README.md has the schema.
 
-84 calls frozen, 82 judged, 88 runs logged.
+86 calls frozen, 84 judged, 89 runs logged.
 
 ## NIFTY
 
 | | |
 | --- | --- |
-| Judged sessions | 40 |
-| Right / wrong / no lean or flat | 17 / 19 / 4 |
-| "Always up" would have been right | 24 of 40 |
-| Close off the line, average | 210 points (0.83%) |
-| Net miss (market minus line) | +0.09%, the market closed above the line |
-| Close inside its likely range (68%) | 21 of 40 |
-| Close inside its wide range (95%) | 31 of 40 |
-| Open off the call, average | 158 points |
+| Judged sessions | 41 |
+| Right / wrong / no lean or flat | 18 / 19 / 4 |
+| "Always up" would have been right | 25 of 41 |
+| Close off the line, average | 208 points (0.83%) |
+| Net miss (market minus line) | +0.11%, the market closed above the line |
+| Close inside its likely range (68%) | 22 of 41 |
+| Close inside its wide range (95%) | 32 of 41 |
+| Open off the call, average | 155 points |
 
 The last 20 sessions, newest first (the call each session is judged on):
 
 | Session | Call | Odds up | Line said | Closed | Off by | Verdict | First reason |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-31 | up (advance) | 57% | 25,174 | 25,310 (+0.69%) | +136 | right |  |
 | 2026-12-30 | no lean (advance) | 47% | 25,211 | 25,079 (-0.57%) | -133 | no-call | The lines parted at 12:20 and did not meet again. |
 | 2026-12-29 | down (advance) | 32% | 25,331 | 25,223 (-0.66%) | -107 | right |  |
 | 2026-12-28 | up (advance) | 65% | 25,345 | 25,391 (+0.44%) | +46 | right |  |
@@ -40,23 +41,22 @@ The last 20 sessions, newest first (the call each session is judged on):
 | 2026-12-07 | down (advance) | 36% | 25,606 | 25,921 (+0.86%) | +315 | wrong | 16 strong headlines after the call pointed up. The loudest, at 15:09: "Tech Mahindra Shares Hit Record High as |
 | 2026-12-04 | down (open) | 38% | 25,640 | 25,699 (+0.08%) | +58 | wrong | Most of the miss was there at the open: it opened at 25,677.65, the call said 25,616.88 (+61 pts). |
 | 2026-12-03 | no lean (advance) | 47% | 25,651 | 25,649 (-0.08%) | -3 | no-call |  |
-| 2026-12-02 | up (advance) | 68% | 25,991 | 25,670 (-0.86%) | -321 | wrong | Most of the miss was there at the open: it opened at 25,800.70, the call said 26,129.34 (-329 pts). |
 
 By the situation the call was made in (two or more sessions):
 
 | Situation | Sessions | Right |
 | --- | --- | --- |
-| mixed news | 33 | 15 (45%) |
-| VIX normal | 30 | 12 (40%) |
-| FII buying | 25 | 12 (48%) |
-| RSI overbought | 20 | 9 (45%) |
+| mixed news | 34 | 16 (47%) |
+| VIX normal | 31 | 13 (42%) |
+| FII buying | 26 | 13 (50%) |
+| RSI overbought | 21 | 10 (48%) |
+| an uptrend | 19 | 10 (53%) |
 | a gap-up open | 18 | 11 (61%) |
-| an uptrend | 18 | 9 (50%) |
 | a gap-down open | 10 | 3 (30%) |
 | RSI mid-range | 10 | 6 (60%) |
+| a flat open | 9 | 4 (44%) |
 | a range-bound tape | 9 | 4 (44%) |
 | a downtrend | 9 | 4 (44%) |
-| a flat open | 8 | 3 (38%) |
 | FII flat | 6 | 2 (33%) |
 | RSI oversold | 6 | 2 (33%) |
 | VIX elevated | 6 | 5 (83%) |
@@ -67,19 +67,20 @@ By the situation the call was made in (two or more sessions):
 
 | | |
 | --- | --- |
-| Judged sessions | 40 |
-| Right / wrong / no lean or flat | 10 / 11 / 19 |
-| "Always up" would have been right | 23 of 39 |
-| Close off the line, average | 724 points (0.88%) |
-| Net miss (market minus line) | +0.08%, the market closed above the line |
-| Close inside its likely range (68%) | 30 of 40 |
-| Close inside its wide range (95%) | 38 of 40 |
-| Open off the call, average | 556 points |
+| Judged sessions | 41 |
+| Right / wrong / no lean or flat | 10 / 11 / 20 |
+| "Always up" would have been right | 24 of 40 |
+| Close off the line, average | 715 points (0.87%) |
+| Net miss (market minus line) | +0.09%, the market closed above the line |
+| Close inside its likely range (68%) | 31 of 41 |
+| Close inside its wide range (95%) | 39 of 41 |
+| Open off the call, average | 543 points |
 
 The last 20 sessions, newest first (the call each session is judged on):
 
 | Session | Call | Odds up | Line said | Closed | Off by | Verdict | First reason |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-31 | no lean (advance) | 51% | 81,759 | 82,115 (+0.58%) | +357 | no-call | FII bought ₹1,493 crore in cash that day. |
 | 2026-12-30 | down (advance) | 42% | 81,618 | 81,643 (-0.32%) | +25 | right |  |
 | 2026-12-29 | no lean (advance) | 48% | 82,431 | 81,906 (-0.74%) | -525 | no-call | The lines parted at 11:02 and did not meet again. |
 | 2026-12-28 | no lean (advance) | 51% | 82,299 | 82,519 (+0.46%) | +220 | no-call | 29 strong headlines after the call pointed up. The loudest, at 14:42: "Small-cap stock under ₹50 with 1:10 sto |
@@ -99,7 +100,6 @@ The last 20 sessions, newest first (the call each session is judged on):
 | 2026-12-07 | down (advance) | 35% | 83,562 | 84,478 (+0.81%) | +916 | wrong | 16 strong headlines after the call pointed up. The loudest, at 15:09: "Tech Mahindra Shares Hit Record High as |
 | 2026-12-04 | no lean (open) | 49% | 83,250 | 83,797 (+0.52%) | +547 | no-call | Most of the miss was there at the open: it opened at 83,623.68, the call said 83,170.06 (+454 pts). |
 | 2026-12-03 | no lean (advance) | 49% | 83,554 | 83,367 (-0.32%) | -186 | no-call | After the call was frozen, the US VIX rose 17.6%, S&P 500 futures fell 0.7%. |
-| 2026-12-02 | up (advance) | 79% | 85,119 | 83,631 (-1.01%) | -1488 | wrong | Most of the miss was there at the open: it opened at 84,104.94, the call said 85,253.39 (-1,148 pts). |
 
 By the situation the call was made in (two or more sessions):
 
@@ -134,14 +134,14 @@ By the situation the call was made in (two or more sessions):
 
 | Input | Right way | Wrong way | Rate |
 | --- | --- | --- | --- |
-| momentum | 43 | 32 | 57% |
-| seasonal | 42 | 32 | 57% |
-| global | 34 | 39 | 47% |
-| levels | 34 | 27 | 56% |
-| options | 25 | 29 | 46% |
-| flow | 23 | 25 | 48% |
-| kronos | 17 | 19 | 47% |
-| news | 15 | 17 | 47% |
+| momentum | 45 | 32 | 58% |
+| seasonal | 44 | 32 | 58% |
+| global | 36 | 39 | 48% |
+| levels | 34 | 29 | 54% |
+| options | 25 | 31 | 45% |
+| flow | 23 | 27 | 46% |
+| kronos | 18 | 19 | 49% |
+| news | 15 | 18 | 45% |
 | structure | 11 | 20 | 35% |
 | crowd | 3 | 8 | 27% |
 
@@ -155,9 +155,8 @@ By the situation the call was made in (two or more sessions):
 
 ## What the record had learned at the last run
 
-- judged sessions behind the fit: 40
-- opening gap gain: 0.727 from 41 opens
-- session move size: 0.4, lean 0.00% from 40 sessions (raw slope 0.206, lean t 1.09)
+- judged sessions behind the fit: 41
+- opening gap gain: 0.726 from 42 opens
+- session move size: 0.4, lean 0.00% from 41 sessions (raw slope 0.206, lean t 1.23)
 - lane weights: news 0.1653, momentum 0.1539, global 0.11, structure 0.0894, seasonal 0.0865, levels 0.0551, flow 0.0482, options 0.0764, model 0.0664, kronos 0.0531, history 0.0565, crowd 0.0392
-- notes from that run: NIFTY: 2026-12-31 already has its advance call | SENSEX: 2026-12-31 already has its advance call
 
